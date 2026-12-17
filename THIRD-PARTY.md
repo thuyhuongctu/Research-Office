@@ -137,6 +137,9 @@ do tác giả cung cấp. Phim khai `preload="none"` nên **không** được t�
 trang; chỉ khi khách bấm «Watch the intro» trình duyệt mới tải tệp, và tải từ
 chính kho này. Hai hình đứng của An và Tùng (`npc-an-dung.webp`,
 `npc-tung-dung.webp`) được thay bằng bản tách nền mới cùng đợt.
+Ngày 17/12/2026, ảnh của năm nhân vật và ảnh Hương AI được thay bằng bản tách
+nền đã sửa viền ở trang jemappellehuong.com (`npc-*-v2.webp`, `npc-*-dung-v2.webp`,
+`huong-ai-chao-v3.webp`), cùng nguồn và cùng tác giả; tệp cũ giữ nguyên trong kho.
 
 **Không có ảnh, nhạc hay video của bên thứ ba.** Tệp nhạc ở bàn nhân vật Minh
 và nhạc nền của phim có lời của tác giả, nhạc dựng bằng công cụ (xem đầu tệp này).

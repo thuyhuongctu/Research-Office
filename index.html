@@ -270,9 +270,9 @@ body.mo-thoai #can,body.mo-thoai #goiy-tay{display:none}
   #the b{font-size:.8rem} #the span{font-size:.62rem}
   #dieu a{display:none}
 }
-/* Nút «Ẩn tuyết» (assets/js/tuyet-roi.js) nằm trên cần gạt và thanh điều khiển (20–23) nhưng dưới bảng hội thoại (40),
+/* Nút «Ẩn tuyết» và nút ❄ bật lại (assets/js/tuyet-roi.js) nằm trên cần gạt và thanh điều khiển (20–23) nhưng dưới bảng hội thoại (40),
    bảng thang (45) và màn mở đầu (60): mở bảng thì bảng che nút, nút không che chữ trong bảng ở màn 390 px. */
-.tuyet-an{z-index:30 !important}
+.tuyet-an,.tuyet-bat{z-index:30 !important}
 </style>
 </head>
 <body>
@@ -630,7 +630,7 @@ function veBangAB() {
 }
 
 /* =============================== NHÂN VẬT ================================= */
-var ANH_NGUOI = 'assets/img/huong-ai-chao.webp', ANH_TL = 307 / 820, ANH_CAO = 1.95;
+var ANH_NGUOI = 'assets/img/huong-ai-chao-v3.webp', ANH_TL = 307 / 820, ANH_CAO = 1.95;
 var nap = new T.TextureLoader();
 var texBong = (function () {
   var cv = document.createElement('canvas'); cv.width = cv.height = 128; var g = cv.getContext('2d');
