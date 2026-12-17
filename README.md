@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/img/logo/logo-tron.webp" alt="Le Bureau de Hương logo" width="160">
   &nbsp;&nbsp;
-  <img src="assets/img/huong-ai-chao.webp" alt="Je m'appelle Hương, the author's character, waving" height="160">
+  <img src="assets/img/huong-ai-chao-v3.webp" alt="Je m'appelle Hương, the author's character, waving" height="160">
 </p>
 
 # Le Bureau de Hương
