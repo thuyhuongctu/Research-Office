@@ -15,7 +15,7 @@ request at all.** Visitors walk in, meet six characters, and read what the
 author's dissertation studies. Every answer is written in advance by the author
 and stored in the page. **Nothing is generated at run time.**
 
-▶ **[Open the office](https://bureau.jemappellehuong.com/)**
+▶ **[Open the office](https://bureau.jemappellehuong.com/)** · **[Get the Windows app on Microsoft Store](https://apps.microsoft.com/detail/9N8XDGPQ7LHW)** (free)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22971293.svg)](https://doi.org/10.5281/zenodo.22971293)
 
