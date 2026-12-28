@@ -1,0 +1,7 @@
+# robots.txt: Le Bureau de Hương (văn phòng nghiên cứu)
+# Phục vụ trên GitHub Pages tại https://bureau.jemappellehuong.com/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bureau.jemappellehuong.com/sitemap.xml
