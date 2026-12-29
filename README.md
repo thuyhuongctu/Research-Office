@@ -33,6 +33,17 @@ film opens from the *Watch the intro* button on the start screen
 
 ---
 
+## Opening scene
+
+On a first visit the floor plan lies on a desk, the walls rise from it, the
+furniture and colours follow, the lamps come on, and the camera flies through
+the door to the spot where the visitor starts walking (about 14 seconds). It can
+be skipped at any time and replayed from the start screen, and it does not play
+by itself when the device asks for reduced motion. The plan is drawn from the
+dimensions of the 3D model, not from an image.
+
+---
+
 ## What is in the room
 
 **Six characters.** Je m'appelle Hương is the author herself and answers eight
@@ -97,6 +108,7 @@ There is no server and no build step: opening `index.html` is enough.
 | --- | --- |
 | `index.html` | page layout, user interface, walking loop and panels |
 | `assets/js/office-builder.js` | builds the 3D room and the clay figures |
+| `assets/js/mo-dau-van-phong.js` | the opening scene, drawn from the same 3D model |
 | `assets/js/characters.js` | the cast and their pre-written answers |
 | `assets/vendor/three-r128.min.js` | three.js, copied unmodified into the repository |
 | `assets/img/logo/` | the round logo and the wordmark |
