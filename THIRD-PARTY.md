@@ -146,6 +146,14 @@ và nhạc nền của phim có lời của tác giả, nhạc dựng bằng cô
 
 ---
 
+## Bản đồ Việt Nam in chìm (`assets/js/ban-do-chim.js`)
+
+Đường bờ đất liền và đảo ven bờ giản lược từ Natural Earth 1:10m
+(<https://www.naturalearthdata.com/>), phạm vi công cộng. Quần đảo Hoàng Sa và
+quần đảo Trường Sa do tác giả đặt theo kinh vĩ độ.
+
+---
+
 ## Ngoài kiểm kê: công cụ làm việc trong `.claude/skills/`
 
 Thư mục `.claude/skills/` chứa 15 skill của K-Dense (MIT) cho trợ lý AI dùng
